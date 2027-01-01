@@ -1,3 +1,8 @@
+Unreleased
+----------
+
+* Accept explicit column types in :meth:`.Table.from_dbf` to preserve text codes.
+
 0.2.4 - December 15, 2025
 -------------------------
 
